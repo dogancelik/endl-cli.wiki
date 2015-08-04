@@ -1,4 +1,12 @@
-## Example #1 (JSON)
+## Example #1
+
+Downloads mp3tag.
+
+```sh
+endl d "http://www.mp3tag.de/en/download.html" "div.download a"
+```
+
+## Example #2 (JSON)
 
 Create a file named `test.json`
 
@@ -33,7 +41,7 @@ endl l test.json
 
 **Tip: Root object can be an array or an object.** (Same for YAML)
 
-## Example #2 (YAML)
+## Example #3 (YAML)
 
 Create a file named `test.yml`
 
