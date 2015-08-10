@@ -33,7 +33,7 @@ Create a file named `test.json`
 ]
 ```
 
-**Tip: All options are explained [here](https://github.com/dogancelik/endl/wiki/Parser)**
+:white_check_mark: **Tip: All options are explained [here](https://github.com/dogancelik/endl/wiki/Parser)**
 
 And run *endl-cli* with this command:
 
@@ -41,7 +41,7 @@ And run *endl-cli* with this command:
 endl l test.json
 ```
 
-**Tip: Root object can be an array or an object.** (Same for YAML)
+:white_check_mark: **Tip: Root object can be an array or an object.** (Same for YAML)
 
 ## Example #3 (YAML)
 
@@ -60,4 +60,4 @@ Run *endl-cli* with this command:
 endl l test.yml
 ```
 
-**Tip: Use [jsontoyaml.com](http://jsontoyaml.com/) to convert JSON to YAML.**
+:white_check_mark: **Tip: Use [jsontoyaml.com](http://jsontoyaml.com/) to convert JSON to YAML.**
