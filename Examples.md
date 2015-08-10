@@ -33,6 +33,8 @@ Create a file named `test.json`
 ]
 ```
 
+**Tip: All options are explained [here](https://github.com/dogancelik/endl/wiki/Parser)**
+
 And run *endl-cli* with this command:
 
 ```sh
