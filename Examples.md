@@ -60,10 +60,10 @@ Run *endl-cli* with this command:
 endl l test.yml
 ```
 
+:white_check_mark: **Tip: Use [jsontoyaml.com](http://jsontoyaml.com/) to convert JSON to YAML.**
+
 ## Download #4
 Download SlimerJS and extract all PNG files in `./slimerjs`
 ```sh
 endl dx "http://slimerjs.org/download.html" "a.btn" -i 4 --mep --glob *.png --cdr ^slimerjs --to ./slimerjs
 ```
-
-:white_check_mark: **Tip: Use [jsontoyaml.com](http://jsontoyaml.com/) to convert JSON to YAML.**
